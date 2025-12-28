@@ -4,33 +4,33 @@ import { Dress, Testimonial } from './types';
 export const DRESSES: Dress[] = [
   { 
     id: '1', 
-    url: 'https://images.unsplash.com/photo-1594462250122-b1313393b3f1?auto=format&fit=crop&q=80&w=800', 
-    title: 'דגם סילואט' 
+    url: 'https://lh3.googleusercontent.com/d/1anWnBrWYIzpX4713EBl0DDslz_5Brpys', 
+    title: 'The Graceful Silhouette' 
   },
   { 
     id: '2', 
-    url: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&q=80&w=800', 
-    title: 'תחרה וינטאג\'' 
+    url: 'https://lh3.googleusercontent.com/d/1arw3_DZaiQvgOsBLxRMA6Xj05Ga4-Pen', 
+    title: 'Vintage Ivory Lace' 
   },
   { 
     id: '3', 
-    url: 'https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&q=80&w=800', 
-    title: 'מינימליזם מודרני' 
+    url: 'https://lh3.googleusercontent.com/d/1akk4bS7cROyonKEFbOBVNqXyxgTU3Qjw', 
+    title: 'Modern Minimalist' 
   },
   { 
     id: '4', 
-    url: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&q=80&w=800', 
-    title: 'שמלת טול אוורירית' 
+    url: 'https://lh3.googleusercontent.com/d/1akjws8KU4lYRgDmF9Ckgb2ldxOm7p-1_', 
+    title: 'Ethereal Tulle' 
   },
   { 
     id: '5', 
-    url: 'https://images.unsplash.com/photo-1541250848049-b4f71413cc30?auto=format&fit=crop&q=80&w=800', 
-    title: 'דגם רויאל' 
+    url: 'https://lh3.googleusercontent.com/d/1akgcU2fx0pwsAuNfDfra_SXTutGgF8RU', 
+    title: 'The Royal Train' 
   },
   { 
     id: '6', 
-    url: 'https://images.unsplash.com/photo-1549416878-b9ca35c2d47a?auto=format&fit=crop&q=80&w=800', 
-    title: 'פרחי אפליקציה' 
+    url: 'https://lh3.googleusercontent.com/d/1anWnBrWYIzpX4713EBl0DDslz_5Brpys', 
+    title: 'Floral Appliqué' 
   },
 ];
 
